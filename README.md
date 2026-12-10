@@ -124,6 +124,21 @@ Then follow the README on that branch.
 
 ---
 
+## Roadmap
+
+The map squeezes every row into 2D or 3D at once, so the distances you see on it are only roughly right (search itself
+always uses the full 384-dimensional vectors, so results are exact). The next features make the map accurate where
+you are actually looking, by doing the reduction *after* the search:
+
+1. **Local re-projection:** re-run the reduction on just the top results of a search, so the map of those results
+   keeps their real structure: sub-topics, outliers and near-duplicates.
+2. **Query-anchored radial layout:** put the search in the centre and place each result at its exact similarity
+   distance from it, so closer to the middle always means more relevant.
+3. **Query lens:** lay the results out along the directions of meaning the search itself cares about, so the same
+   data is arranged differently depending on what you ask.
+
+Want to help with one? Comment on its issue or open one.
+
 ## Contributing
 
 Issues and pull requests are welcome. Found a bug or have an idea? [Open an issue](https://github.com/mahiraskari/embeddedcosine/issues/new).
