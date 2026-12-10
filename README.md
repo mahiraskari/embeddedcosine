@@ -127,7 +127,8 @@ Then follow the README on that branch.
 ## Contributing
 
 Issues and pull requests are welcome. Found a bug or have an idea? [Open an issue](https://github.com/mahiraskari/embeddedcosine/issues/new).
-For code changes, fork the repo, make your change on a branch, and open a pull request with a short description.
+For code changes, see [CONTRIBUTING.md](CONTRIBUTING.md) for setup, which branch to target, and what to check
+before opening a pull request.
 
 ## Security
 
